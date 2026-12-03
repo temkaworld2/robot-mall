@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "title": "Robotmall",
+    "description": "Ухаалаг гэр ахуйн технологийн дэлгүүр"
+  },
+  "nav": {
+    "home": "Нүүр",
+    "products": "Бүтээгдэхүүн",
+    "about": "Бидний тухай",
+    "support": "Тусламж",
+    "contact": "Холбоо",
+    "brand": "Robotmall"
+  },
+  "common": {
+    "viewAll": "Бүгдийг харах",
+    "loading": "Ачаалж байна...",
+    "addToCart": "Сагсанд нэмэх"
+  },
+  "auth": {
+    "email": "И-мэйл",
+    "password": "Нууц үг",
+    "login": "Нэвтрэх",
+    "register": "Бүртгүүлэх",
+    "firstName": "Нэр",
+    "lastName": "Овог",
+    "phone": "Утас"
+  },
+  "product": {
+    "addToCart": "Сагсанд нэмэх",
+    "detail": "Бүтээгдэхүүний дэлгэрэнгүй"
+  },
+  "cart": {
+    "title": "Сагс",
+    "empty": "Таны сагс хоосон байна."
+  },
+  "checkout": {
+    "title": "Захиалга"
+  },
+  "payment": {
+    "title": "Төлбөр"
+  }
+}

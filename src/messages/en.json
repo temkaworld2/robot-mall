@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "title": "Robotmall",
+    "description": "Premium smart home technology store"
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About",
+    "support": "Support",
+    "contact": "Contact",
+    "brand": "Robotmall"
+  },
+  "common": {
+    "viewAll": "View all",
+    "loading": "Loading...",
+    "addToCart": "Add to cart"
+  },
+  "auth": {
+    "email": "Email",
+    "password": "Password",
+    "login": "Login",
+    "register": "Register",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "phone": "Phone"
+  },
+  "product": {
+    "addToCart": "Add to cart",
+    "detail": "Product detail"
+  },
+  "cart": {
+    "title": "Cart",
+    "empty": "Your cart is empty."
+  },
+  "checkout": {
+    "title": "Checkout"
+  },
+  "payment": {
+    "title": "Payment"
+  }
+}

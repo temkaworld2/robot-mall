@@ -1,0 +1,1 @@
+export interface IMenuItem{_id:string;label?:string;name?:string;url?:string;link?:string;order?:number;kind?:'header'|'footer'}export interface IPage{_id:string;name?:string;title?:string;slug:string;description?:string;content?:string}

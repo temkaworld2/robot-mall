@@ -1,0 +1,1 @@
+"use client";import { useCurrentUser } from '@/hooks/auth';export default function Profile(){const{currentUser}=useCurrentUser();return <div className='container py-20'><h1 className='text-5xl font-black'>Profile</h1><div className='glass mt-8 rounded-3xl p-6'>{currentUser?.email||'Please login to view profile.'}</div></div>}

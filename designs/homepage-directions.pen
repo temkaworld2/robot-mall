@@ -1,0 +1,2745 @@
+{
+  "version": "2.20",
+  "children": [
+    {
+      "type": "frame",
+      "id": "bi8Au",
+      "x": 0,
+      "y": 0,
+      "name": "Frame",
+      "clip": true,
+      "width": 800,
+      "height": 600,
+      "fill": "#FFFFFF",
+      "layout": "none"
+    },
+    {
+      "type": "frame",
+      "id": "j2Bay",
+      "x": 0,
+      "y": 0,
+      "name": "Option D — Premium Industrial Minimal",
+      "width": 1440,
+      "height": 3100,
+      "fill": "#F8FAFC",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "W7bR4t",
+          "name": "Header",
+          "width": "fill_container",
+          "height": 74,
+          "fill": "#FFFFFFEE",
+          "padding": [
+            20,
+            46
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "mNPmf",
+              "name": "Logo",
+              "fill": "#0F172A",
+              "content": "ESCALATOR CLEANING",
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "850"
+            },
+            {
+              "type": "frame",
+              "id": "NLAR5",
+              "name": "Nav",
+              "gap": 28,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "EweMA",
+                  "name": "Nav Home",
+                  "fill": "#334155",
+                  "content": "Home",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "aQ1yv",
+                  "name": "Nav Products",
+                  "fill": "#334155",
+                  "content": "Products",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "yYQp8",
+                  "name": "Nav About",
+                  "fill": "#334155",
+                  "content": "About",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "GZHla",
+                  "name": "Nav Support",
+                  "fill": "#334155",
+                  "content": "Support",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "ljOLC",
+                  "name": "Nav Contact",
+                  "fill": "#334155",
+                  "content": "Contact",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "yCFFG",
+              "name": "Shop now Button",
+              "fill": "#0F172A",
+              "cornerRadius": 999,
+              "padding": [
+                14,
+                22
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "VeIeC",
+                  "name": "Label",
+                  "fill": "#FFFFFF",
+                  "content": "Shop now",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "800"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Mj5If",
+          "name": "Hero",
+          "width": "fill_container",
+          "height": 760,
+          "fill": "#F8FAFC",
+          "gap": 62,
+          "padding": [
+            76,
+            66
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "KRY8N",
+              "name": "Hero Copy",
+              "width": 610,
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "FmHTg",
+                  "name": "Kicker",
+                  "fill": "#2563EB",
+                  "content": "PREMIUM FACILITY CLEANING STORE",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "850"
+                },
+                {
+                  "type": "text",
+                  "id": "w8XhxO",
+                  "name": "Title",
+                  "fill": "#0F172A",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Professional escalator cleaning, presented like premium equipment.",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Inter",
+                  "fontSize": 66,
+                  "fontWeight": "880"
+                },
+                {
+                  "type": "text",
+                  "id": "iCe0V",
+                  "name": "Body",
+                  "fill": "#475569",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "A clean, high-trust ecommerce experience for machines, detergents, brush kits, and replacement parts with delivery and pickup.",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "frame",
+                  "id": "nRYlp",
+                  "name": "CTAs",
+                  "gap": 14,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "JvAvw",
+                      "name": "Shop products Button",
+                      "fill": "#2563EB",
+                      "cornerRadius": 999,
+                      "padding": [
+                        14,
+                        22
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "euCO3",
+                          "name": "Label",
+                          "fill": "#FFFFFF",
+                          "content": "Shop products",
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "800"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ps3BU",
+                      "name": "Get guidance Button",
+                      "fill": "#EAF1FF",
+                      "cornerRadius": 999,
+                      "padding": [
+                        14,
+                        22
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "lZDax",
+                          "name": "Label",
+                          "fill": "#0F172A",
+                          "content": "Get guidance",
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "800"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "c28OSK",
+              "name": "Premium Product Stage",
+              "width": "fill_container",
+              "height": 540,
+              "fill": "#FFFFFF",
+              "cornerRadius": 44,
+              "stroke": "#D8E2F3",
+              "strokeWidth": 1,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "b6eB9T",
+                  "x": 88,
+                  "y": 60,
+                  "name": "Soft Blue Halo",
+                  "fill": "#2563EB22",
+                  "width": 420,
+                  "height": 340
+                },
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 36,
+                  "id": "vXMs9",
+                  "x": 190,
+                  "y": 160,
+                  "name": "Device Body",
+                  "fill": "#0F172A",
+                  "width": 260,
+                  "height": 150
+                },
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 14,
+                  "id": "Q1PkG",
+                  "x": 242,
+                  "y": 203,
+                  "name": "Device Face",
+                  "fill": "#FFFFFF",
+                  "width": 150,
+                  "height": 36
+                },
+                {
+                  "type": "ellipse",
+                  "id": "u6yxi",
+                  "x": 208,
+                  "y": 292,
+                  "name": "Wheel 1",
+                  "fill": "#2563EB",
+                  "width": 64,
+                  "height": 64
+                },
+                {
+                  "type": "ellipse",
+                  "id": "j8S8w",
+                  "x": 370,
+                  "y": 292,
+                  "name": "Wheel 2",
+                  "fill": "#2563EB",
+                  "width": 64,
+                  "height": 64
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f9MwDh",
+          "name": "Promise Strip",
+          "width": "fill_container",
+          "height": 190,
+          "fill": "#0F172A",
+          "gap": 20,
+          "padding": [
+            36,
+            66
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "p4TEVD",
+              "name": "Fast ordering",
+              "width": "fill_container",
+              "fill": "#FFFFFF10",
+              "cornerRadius": 22,
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 22,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "YVMYG",
+                  "name": "Fast ordering Title",
+                  "fill": "#FFFFFF",
+                  "content": "Fast ordering",
+                  "fontFamily": "Inter",
+                  "fontSize": 19,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "WLMfZ",
+                  "name": "Fast ordering Caption",
+                  "fill": "#94A3B8",
+                  "content": "Built for operators",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "VpwQX",
+              "name": "Delivery + pickup",
+              "width": "fill_container",
+              "fill": "#FFFFFF10",
+              "cornerRadius": 22,
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 22,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "xuijN",
+                  "name": "Delivery + pickup Title",
+                  "fill": "#FFFFFF",
+                  "content": "Delivery + pickup",
+                  "fontFamily": "Inter",
+                  "fontSize": 19,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "aRN2E",
+                  "name": "Delivery + pickup Caption",
+                  "fill": "#94A3B8",
+                  "content": "Built for operators",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "PLjv5",
+              "name": "Expert support",
+              "width": "fill_container",
+              "fill": "#FFFFFF10",
+              "cornerRadius": 22,
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 22,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "I5c5SQ",
+                  "name": "Expert support Title",
+                  "fill": "#FFFFFF",
+                  "content": "Expert support",
+                  "fontFamily": "Inter",
+                  "fontSize": 19,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "iQVu1",
+                  "name": "Expert support Caption",
+                  "fill": "#94A3B8",
+                  "content": "Built for operators",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "i4YyF5",
+              "name": "Commercial grade",
+              "width": "fill_container",
+              "fill": "#FFFFFF10",
+              "cornerRadius": 22,
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 22,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "G2Iw0F",
+                  "name": "Commercial grade Title",
+                  "fill": "#FFFFFF",
+                  "content": "Commercial grade",
+                  "fontFamily": "Inter",
+                  "fontSize": 19,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "jXMou",
+                  "name": "Commercial grade Caption",
+                  "fill": "#94A3B8",
+                  "content": "Built for operators",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "U9pl4",
+          "name": "Featured Products",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 34,
+          "padding": [
+            86,
+            66
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "OKKOr",
+              "name": "Section Title",
+              "fill": "#0F172A",
+              "textGrowth": "fixed-width",
+              "width": 760,
+              "content": "Curated products for escalator maintenance teams.",
+              "lineHeight": 1.1,
+              "fontFamily": "Inter",
+              "fontSize": 46,
+              "fontWeight": "850"
+            },
+            {
+              "type": "frame",
+              "id": "YuSJp",
+              "name": "Product Grid",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "jWR77",
+                  "name": "Compact Cleaner Card",
+                  "width": "fill_container",
+                  "height": 320,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 28,
+                  "stroke": "#D8E2F3",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 15,
+                  "padding": 22,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "MdLaC",
+                      "name": "Compact Cleaner Visual",
+                      "width": "fill_container",
+                      "height": 135,
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 135,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#EEF5FF",
+                            "position": 0
+                          },
+                          {
+                            "color": "#2563EB",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "cornerRadius": 20,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "h2NQkF",
+                          "x": 82,
+                          "y": 24,
+                          "name": "Glow",
+                          "fill": "#FFFFFF99",
+                          "width": 128,
+                          "height": 84
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 16,
+                          "id": "swdVc",
+                          "x": 124,
+                          "y": 44,
+                          "name": "Machine",
+                          "fill": "#020817",
+                          "width": 108,
+                          "height": 58
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 6,
+                          "id": "I7Ofzs",
+                          "x": 144,
+                          "y": 58,
+                          "name": "Accent",
+                          "fill": "#38BDF8",
+                          "width": 68,
+                          "height": 12
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "qMMK6",
+                      "name": "Compact Cleaner Name",
+                      "fill": "#0F172A",
+                      "content": "Compact Cleaner",
+                      "fontFamily": "Inter",
+                      "fontSize": 19,
+                      "fontWeight": "850"
+                    },
+                    {
+                      "type": "text",
+                      "id": "xFCpJ",
+                      "name": "Compact Cleaner Desc",
+                      "fill": "#64748B",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Commercial-grade product for escalator maintenance teams.",
+                      "lineHeight": 1.1,
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "d89oky",
+                      "name": "Compact Cleaner Action",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "FNN1K",
+                          "name": "Price",
+                          "fill": "#2563EB",
+                          "content": "Shop now",
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "800"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "IACEU",
+                          "name": "Add Button",
+                          "fill": "#0F172A",
+                          "cornerRadius": 999,
+                          "padding": [
+                            14,
+                            22
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Vurzf",
+                              "name": "Label",
+                              "fill": "#FFFFFF",
+                              "content": "Add",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "800"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "J8EE2A",
+                  "name": "Brush System Card",
+                  "width": "fill_container",
+                  "height": 320,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 28,
+                  "stroke": "#D8E2F3",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 15,
+                  "padding": 22,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "QdXA8",
+                      "name": "Brush System Visual",
+                      "width": "fill_container",
+                      "height": 135,
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 135,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#EEF5FF",
+                            "position": 0
+                          },
+                          {
+                            "color": "#38BDF8",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "cornerRadius": 20,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "iGMEw",
+                          "x": 82,
+                          "y": 24,
+                          "name": "Glow",
+                          "fill": "#FFFFFF99",
+                          "width": 128,
+                          "height": 84
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 16,
+                          "id": "grgMB",
+                          "x": 124,
+                          "y": 44,
+                          "name": "Machine",
+                          "fill": "#020817",
+                          "width": 108,
+                          "height": 58
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 6,
+                          "id": "gZJVF",
+                          "x": 144,
+                          "y": 58,
+                          "name": "Accent",
+                          "fill": "#38BDF8",
+                          "width": 68,
+                          "height": 12
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "Pj3Ad",
+                      "name": "Brush System Name",
+                      "fill": "#0F172A",
+                      "content": "Brush System",
+                      "fontFamily": "Inter",
+                      "fontSize": 19,
+                      "fontWeight": "850"
+                    },
+                    {
+                      "type": "text",
+                      "id": "qmYGt",
+                      "name": "Brush System Desc",
+                      "fill": "#64748B",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Commercial-grade product for escalator maintenance teams.",
+                      "lineHeight": 1.1,
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YJwgP",
+                      "name": "Brush System Action",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "H9zqrx",
+                          "name": "Price",
+                          "fill": "#2563EB",
+                          "content": "Shop now",
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "800"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "PPM5z",
+                          "name": "Add Button",
+                          "fill": "#0F172A",
+                          "cornerRadius": 999,
+                          "padding": [
+                            14,
+                            22
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "t205Q",
+                              "name": "Label",
+                              "fill": "#FFFFFF",
+                              "content": "Add",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "800"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "i1LZEl",
+                  "name": "Care Chemicals Card",
+                  "width": "fill_container",
+                  "height": 320,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 28,
+                  "stroke": "#D8E2F3",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 15,
+                  "padding": 22,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "K7rx8",
+                      "name": "Care Chemicals Visual",
+                      "width": "fill_container",
+                      "height": 135,
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 135,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#EEF5FF",
+                            "position": 0
+                          },
+                          {
+                            "color": "#64748B",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "cornerRadius": 20,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "nwP1x",
+                          "x": 82,
+                          "y": 24,
+                          "name": "Glow",
+                          "fill": "#FFFFFF99",
+                          "width": 128,
+                          "height": 84
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 16,
+                          "id": "pRUBo",
+                          "x": 124,
+                          "y": 44,
+                          "name": "Machine",
+                          "fill": "#020817",
+                          "width": 108,
+                          "height": 58
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 6,
+                          "id": "BovVS",
+                          "x": 144,
+                          "y": 58,
+                          "name": "Accent",
+                          "fill": "#38BDF8",
+                          "width": 68,
+                          "height": 12
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "NTp55",
+                      "name": "Care Chemicals Name",
+                      "fill": "#0F172A",
+                      "content": "Care Chemicals",
+                      "fontFamily": "Inter",
+                      "fontSize": 19,
+                      "fontWeight": "850"
+                    },
+                    {
+                      "type": "text",
+                      "id": "J1obT",
+                      "name": "Care Chemicals Desc",
+                      "fill": "#64748B",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Commercial-grade product for escalator maintenance teams.",
+                      "lineHeight": 1.1,
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "P1HeH7",
+                      "name": "Care Chemicals Action",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "W7q1m",
+                          "name": "Price",
+                          "fill": "#2563EB",
+                          "content": "Shop now",
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "800"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "W09rCH",
+                          "name": "Add Button",
+                          "fill": "#0F172A",
+                          "cornerRadius": 999,
+                          "padding": [
+                            14,
+                            22
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "LwKOv",
+                              "name": "Label",
+                              "fill": "#FFFFFF",
+                              "content": "Add",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "800"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "w7GZGp",
+          "name": "About Section",
+          "width": "fill_container",
+          "height": 500,
+          "fill": "#F1F5F9",
+          "gap": 58,
+          "padding": [
+            70,
+            66
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "yAdxx",
+              "name": "About Title",
+              "fill": "#0F172A",
+              "textGrowth": "fixed-width",
+              "width": 560,
+              "content": "Less noise, more confidence for commercial buyers.",
+              "lineHeight": 1.1,
+              "fontFamily": "Inter",
+              "fontSize": 45,
+              "fontWeight": "850"
+            },
+            {
+              "type": "text",
+              "id": "xVK4e",
+              "name": "About Body",
+              "fill": "#475569",
+              "textGrowth": "fixed-width",
+              "width": 610,
+              "content": "This direction is calmer and more premium while keeping the Pudu-inspired product-tech structure.",
+              "lineHeight": 1.1,
+              "fontFamily": "Inter",
+              "fontSize": 19,
+              "fontWeight": "500"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "FP9Oa",
+          "name": "Support FAQ",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": [
+            82,
+            220
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "V9nXNI",
+              "name": "Support Title",
+              "fill": "#0F172A",
+              "textGrowth": "fixed-width",
+              "width": 760,
+              "content": "Support before and after checkout.",
+              "lineHeight": 1.1,
+              "fontFamily": "Inter",
+              "fontSize": 42,
+              "fontWeight": "850"
+            },
+            {
+              "type": "frame",
+              "id": "n5pXzo",
+              "name": "Which product fits our escalator?",
+              "width": "fill_container",
+              "cornerRadius": 18,
+              "stroke": "#D8E2F3",
+              "strokeWidth": 1,
+              "padding": [
+                22,
+                26
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "voLYC",
+                  "name": "Question",
+                  "fill": "#0F172A",
+                  "content": "Which product fits our escalator?",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "750"
+                },
+                {
+                  "type": "text",
+                  "id": "KCuye",
+                  "name": "Plus",
+                  "fill": "#2563EB",
+                  "content": "+",
+                  "fontFamily": "Inter",
+                  "fontSize": 24,
+                  "fontWeight": "850"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "RX8Bm",
+              "name": "Can we pick up from store?",
+              "width": "fill_container",
+              "cornerRadius": 18,
+              "stroke": "#D8E2F3",
+              "strokeWidth": 1,
+              "padding": [
+                22,
+                26
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "rRBSi",
+                  "name": "Question",
+                  "fill": "#0F172A",
+                  "content": "Can we pick up from store?",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "750"
+                },
+                {
+                  "type": "text",
+                  "id": "mC6Q7",
+                  "name": "Plus",
+                  "fill": "#2563EB",
+                  "content": "+",
+                  "fontFamily": "Inter",
+                  "fontSize": 24,
+                  "fontWeight": "850"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "MATJY",
+              "name": "Do you sell spare parts?",
+              "width": "fill_container",
+              "cornerRadius": 18,
+              "stroke": "#D8E2F3",
+              "strokeWidth": 1,
+              "padding": [
+                22,
+                26
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "l7cSh",
+                  "name": "Question",
+                  "fill": "#0F172A",
+                  "content": "Do you sell spare parts?",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "750"
+                },
+                {
+                  "type": "text",
+                  "id": "yk6UK",
+                  "name": "Plus",
+                  "fill": "#2563EB",
+                  "content": "+",
+                  "fontFamily": "Inter",
+                  "fontSize": 24,
+                  "fontWeight": "850"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "D3crty",
+          "name": "Contact CTA",
+          "width": "fill_container",
+          "height": 320,
+          "fill": "#0F172A",
+          "padding": [
+            60,
+            66
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "hdAPK",
+              "name": "Contact CTA Title",
+              "fill": "#FFFFFF",
+              "textGrowth": "fixed-width",
+              "width": 620,
+              "content": "Need a full kit for your building?",
+              "lineHeight": 1.1,
+              "fontFamily": "Inter",
+              "fontSize": 42,
+              "fontWeight": "850"
+            },
+            {
+              "type": "frame",
+              "id": "r1ZDy",
+              "name": "Contact sales Button",
+              "fill": "#2563EB",
+              "cornerRadius": 999,
+              "padding": [
+                14,
+                22
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "QmV61",
+                  "name": "Label",
+                  "fill": "#FFFFFF",
+                  "content": "Contact sales",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "800"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "UTMDo",
+          "name": "Footer",
+          "width": "fill_container",
+          "height": 210,
+          "fill": "#020617",
+          "padding": [
+            42,
+            54
+          ],
+          "justifyContent": "space_between",
+          "children": [
+            {
+              "type": "frame",
+              "id": "Wwlad",
+              "name": "Footer Brand",
+              "width": 390,
+              "layout": "vertical",
+              "gap": 14,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "J6ZPx",
+                  "name": "Footer Logo",
+                  "fill": "#FFFFFF",
+                  "content": "ESCALATOR CLEANING",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "850"
+                },
+                {
+                  "type": "text",
+                  "id": "J20Mr",
+                  "name": "Footer Text",
+                  "fill": "#94A3B8",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Machines, brush kits, detergents, pickup, delivery, and expert support for commercial escalator care.",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "FjHzP",
+              "name": "Footer Links",
+              "gap": 62,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "G7qCr",
+                  "name": "Products",
+                  "width": 130,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "FYrZA",
+                      "name": "Products Title",
+                      "fill": "#FFFFFF",
+                      "content": "Products",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "800"
+                    },
+                    {
+                      "type": "text",
+                      "id": "f2aFU",
+                      "name": "Catalog",
+                      "fill": "#94A3B8",
+                      "content": "Catalog",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "OXDzx",
+                      "name": "Delivery",
+                      "fill": "#94A3B8",
+                      "content": "Delivery",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "h0lggJ",
+                      "name": "Warranty",
+                      "fill": "#94A3B8",
+                      "content": "Warranty",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "b5oe1",
+                  "name": "Support",
+                  "width": 130,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "NRneK",
+                      "name": "Support Title",
+                      "fill": "#FFFFFF",
+                      "content": "Support",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "800"
+                    },
+                    {
+                      "type": "text",
+                      "id": "tSqsc",
+                      "name": "Catalog",
+                      "fill": "#94A3B8",
+                      "content": "Catalog",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "dfkJi",
+                      "name": "Delivery",
+                      "fill": "#94A3B8",
+                      "content": "Delivery",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ZnKnQ",
+                      "name": "Warranty",
+                      "fill": "#94A3B8",
+                      "content": "Warranty",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "pAHtz",
+                  "name": "Contact",
+                  "width": 130,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "h3SDvf",
+                      "name": "Contact Title",
+                      "fill": "#FFFFFF",
+                      "content": "Contact",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "800"
+                    },
+                    {
+                      "type": "text",
+                      "id": "BapeP",
+                      "name": "Catalog",
+                      "fill": "#94A3B8",
+                      "content": "Catalog",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "MyVag",
+                      "name": "Delivery",
+                      "fill": "#94A3B8",
+                      "content": "Delivery",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "s6ij6",
+                      "name": "Warranty",
+                      "fill": "#94A3B8",
+                      "content": "Warranty",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "gDJtg",
+      "x": 1520,
+      "y": 0,
+      "name": "Option E — Cyber Blue Marketplace",
+      "width": 1440,
+      "height": 3180,
+      "fill": "#020617",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "UPami",
+          "name": "Header",
+          "width": "fill_container",
+          "height": 74,
+          "fill": "#020617EE",
+          "padding": [
+            20,
+            46
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "mP9OF",
+              "name": "Logo",
+              "fill": "#FFFFFF",
+              "content": "ESCALATOR CLEANING",
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "850"
+            },
+            {
+              "type": "frame",
+              "id": "T9anuJ",
+              "name": "Nav",
+              "gap": 28,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "kIyUe",
+                  "name": "Nav Home",
+                  "fill": "#CBD5E1",
+                  "content": "Home",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "tJsSX",
+                  "name": "Nav Products",
+                  "fill": "#CBD5E1",
+                  "content": "Products",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "z1Za5a",
+                  "name": "Nav About",
+                  "fill": "#CBD5E1",
+                  "content": "About",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "e3B7l2",
+                  "name": "Nav Support",
+                  "fill": "#CBD5E1",
+                  "content": "Support",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "YMnw8",
+                  "name": "Nav Contact",
+                  "fill": "#CBD5E1",
+                  "content": "Contact",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "U5f0z4",
+              "name": "Shop now Button",
+              "fill": "#2563EB",
+              "cornerRadius": 999,
+              "padding": [
+                14,
+                22
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "d5fMRP",
+                  "name": "Label",
+                  "fill": "#FFFFFF",
+                  "content": "Shop now",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "800"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "MvmIJ",
+          "name": "Hero",
+          "width": "fill_container",
+          "height": 820,
+          "layout": "vertical",
+          "gap": 34,
+          "padding": [
+            72,
+            66
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "k2EEgr",
+              "name": "Kicker",
+              "fill": "#38BDF8",
+              "content": "CYBER BLUE CLEANING MARKETPLACE",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "900"
+            },
+            {
+              "type": "text",
+              "id": "Ya8dM",
+              "name": "Title",
+              "fill": "#FFFFFF",
+              "textGrowth": "fixed-width",
+              "width": 980,
+              "content": "A sharper tech marketplace for escalator cleaning equipment.",
+              "lineHeight": 1.1,
+              "fontFamily": "Inter",
+              "fontSize": 74,
+              "fontWeight": "900"
+            },
+            {
+              "type": "text",
+              "id": "H6U5M",
+              "name": "Body",
+              "fill": "#CBD5E1",
+              "textGrowth": "fixed-width",
+              "width": 820,
+              "content": "High-contrast, energetic, and ecommerce-forward — made for product discovery, support, delivery, and guest checkout.",
+              "lineHeight": 1.1,
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "500"
+            },
+            {
+              "type": "frame",
+              "id": "XvXRF",
+              "name": "Hero CTA Row",
+              "gap": 14,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "QQTFD",
+                  "name": "Shop the catalog Button",
+                  "fill": "#38BDF8",
+                  "cornerRadius": 999,
+                  "padding": [
+                    14,
+                    22
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "WSm6S",
+                      "name": "Label",
+                      "fill": "#020617",
+                      "content": "Shop the catalog",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "800"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Dk36S",
+                  "name": "Compare products Button",
+                  "fill": "#FFFFFF18",
+                  "cornerRadius": 999,
+                  "padding": [
+                    14,
+                    22
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "a1uVJ",
+                      "name": "Label",
+                      "fill": "#FFFFFF",
+                      "content": "Compare products",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "800"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Pnzky",
+              "name": "Hero Product Rail",
+              "width": "fill_container",
+              "height": 300,
+              "gap": 22,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "enCrg",
+                  "name": "Cleaner Cyber Card",
+                  "width": "fill_container",
+                  "height": 260,
+                  "fill": "#38BDF820",
+                  "cornerRadius": 32,
+                  "stroke": "#38BDF833",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 14,
+                  "padding": 22,
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "ErytU",
+                      "name": "Cleaner Orb",
+                      "fill": "#FFFFFF33",
+                      "width": 88,
+                      "height": 88
+                    },
+                    {
+                      "type": "text",
+                      "id": "opxAo",
+                      "name": "Cleaner Title",
+                      "fill": "#FFFFFF",
+                      "content": "Cleaner",
+                      "fontFamily": "Inter",
+                      "fontSize": 22,
+                      "fontWeight": "850"
+                    },
+                    {
+                      "type": "text",
+                      "id": "BsuiA",
+                      "name": "Cleaner Link",
+                      "fill": "#CBD5E1",
+                      "content": "Explore category",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "E90A5Q",
+                  "name": "Brush Kit Cyber Card",
+                  "width": "fill_container",
+                  "height": 260,
+                  "fill": "#FFFFFF12",
+                  "cornerRadius": 32,
+                  "stroke": "#38BDF833",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 14,
+                  "padding": 22,
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "j4e5sk",
+                      "name": "Brush Kit Orb",
+                      "fill": "#38BDF855",
+                      "width": 88,
+                      "height": 88
+                    },
+                    {
+                      "type": "text",
+                      "id": "bC5vZ",
+                      "name": "Brush Kit Title",
+                      "fill": "#FFFFFF",
+                      "content": "Brush Kit",
+                      "fontFamily": "Inter",
+                      "fontSize": 22,
+                      "fontWeight": "850"
+                    },
+                    {
+                      "type": "text",
+                      "id": "w9UFl",
+                      "name": "Brush Kit Link",
+                      "fill": "#CBD5E1",
+                      "content": "Explore category",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "EZ71l",
+                  "name": "Detergent Cyber Card",
+                  "width": "fill_container",
+                  "height": 260,
+                  "fill": "#38BDF820",
+                  "cornerRadius": 32,
+                  "stroke": "#38BDF833",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 14,
+                  "padding": 22,
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "yo8kU",
+                      "name": "Detergent Orb",
+                      "fill": "#FFFFFF33",
+                      "width": 88,
+                      "height": 88
+                    },
+                    {
+                      "type": "text",
+                      "id": "bpu7Q",
+                      "name": "Detergent Title",
+                      "fill": "#FFFFFF",
+                      "content": "Detergent",
+                      "fontFamily": "Inter",
+                      "fontSize": 22,
+                      "fontWeight": "850"
+                    },
+                    {
+                      "type": "text",
+                      "id": "SDkJZ",
+                      "name": "Detergent Link",
+                      "fill": "#CBD5E1",
+                      "content": "Explore category",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "y0g1Ai",
+                  "name": "Parts Cyber Card",
+                  "width": "fill_container",
+                  "height": 260,
+                  "fill": "#FFFFFF12",
+                  "cornerRadius": 32,
+                  "stroke": "#38BDF833",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 14,
+                  "padding": 22,
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "vBATX",
+                      "name": "Parts Orb",
+                      "fill": "#38BDF855",
+                      "width": 88,
+                      "height": 88
+                    },
+                    {
+                      "type": "text",
+                      "id": "Brf3n",
+                      "name": "Parts Title",
+                      "fill": "#FFFFFF",
+                      "content": "Parts",
+                      "fontFamily": "Inter",
+                      "fontSize": 22,
+                      "fontWeight": "850"
+                    },
+                    {
+                      "type": "text",
+                      "id": "OVBqY",
+                      "name": "Parts Link",
+                      "fill": "#CBD5E1",
+                      "content": "Explore category",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "X6YwG0",
+          "name": "Marketplace Products",
+          "width": "fill_container",
+          "fill": "#EAF1FF",
+          "layout": "vertical",
+          "gap": 34,
+          "padding": [
+            84,
+            66
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "Za1wy",
+              "name": "Products Title",
+              "fill": "#0F172A",
+              "textGrowth": "fixed-width",
+              "width": 760,
+              "content": "Designed for browsing, comparing, and adding to cart.",
+              "lineHeight": 1.1,
+              "fontFamily": "Inter",
+              "fontSize": 46,
+              "fontWeight": "850"
+            },
+            {
+              "type": "frame",
+              "id": "f16jKk",
+              "name": "Product Grid",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "JqeUf",
+                  "name": "Auto Cleaner Card",
+                  "width": "fill_container",
+                  "height": 320,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 28,
+                  "stroke": "#D8E2F3",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 15,
+                  "padding": 22,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "CO2Ah",
+                      "name": "Auto Cleaner Visual",
+                      "width": "fill_container",
+                      "height": 135,
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 135,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#EEF5FF",
+                            "position": 0
+                          },
+                          {
+                            "color": "#2563EB",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "cornerRadius": 20,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "r4Jwi",
+                          "x": 82,
+                          "y": 24,
+                          "name": "Glow",
+                          "fill": "#FFFFFF99",
+                          "width": 128,
+                          "height": 84
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 16,
+                          "id": "mNBu0",
+                          "x": 124,
+                          "y": 44,
+                          "name": "Machine",
+                          "fill": "#020817",
+                          "width": 108,
+                          "height": 58
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 6,
+                          "id": "H88w0",
+                          "x": 144,
+                          "y": 58,
+                          "name": "Accent",
+                          "fill": "#38BDF8",
+                          "width": 68,
+                          "height": 12
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "YOPmF",
+                      "name": "Auto Cleaner Name",
+                      "fill": "#0F172A",
+                      "content": "Auto Cleaner",
+                      "fontFamily": "Inter",
+                      "fontSize": 19,
+                      "fontWeight": "850"
+                    },
+                    {
+                      "type": "text",
+                      "id": "DnLU2",
+                      "name": "Auto Cleaner Desc",
+                      "fill": "#64748B",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Commercial-grade product for escalator maintenance teams.",
+                      "lineHeight": 1.1,
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "o2jqRp",
+                      "name": "Auto Cleaner Action",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "vyjP0",
+                          "name": "Price",
+                          "fill": "#2563EB",
+                          "content": "Shop now",
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "800"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "fvOzh",
+                          "name": "Add Button",
+                          "fill": "#0F172A",
+                          "cornerRadius": 999,
+                          "padding": [
+                            14,
+                            22
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "qgVzM",
+                              "name": "Label",
+                              "fill": "#FFFFFF",
+                              "content": "Add",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "800"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "G2cP2",
+                  "name": "Deep Brush Card",
+                  "width": "fill_container",
+                  "height": 320,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 28,
+                  "stroke": "#D8E2F3",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 15,
+                  "padding": 22,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Thqf1",
+                      "name": "Deep Brush Visual",
+                      "width": "fill_container",
+                      "height": 135,
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 135,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#EEF5FF",
+                            "position": 0
+                          },
+                          {
+                            "color": "#38BDF8",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "cornerRadius": 20,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "upziA",
+                          "x": 82,
+                          "y": 24,
+                          "name": "Glow",
+                          "fill": "#FFFFFF99",
+                          "width": 128,
+                          "height": 84
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 16,
+                          "id": "N4vEi",
+                          "x": 124,
+                          "y": 44,
+                          "name": "Machine",
+                          "fill": "#020817",
+                          "width": 108,
+                          "height": 58
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 6,
+                          "id": "DTEMQ",
+                          "x": 144,
+                          "y": 58,
+                          "name": "Accent",
+                          "fill": "#38BDF8",
+                          "width": 68,
+                          "height": 12
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "CWFSt",
+                      "name": "Deep Brush Name",
+                      "fill": "#0F172A",
+                      "content": "Deep Brush",
+                      "fontFamily": "Inter",
+                      "fontSize": 19,
+                      "fontWeight": "850"
+                    },
+                    {
+                      "type": "text",
+                      "id": "MDCMP",
+                      "name": "Deep Brush Desc",
+                      "fill": "#64748B",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Commercial-grade product for escalator maintenance teams.",
+                      "lineHeight": 1.1,
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "lE45v",
+                      "name": "Deep Brush Action",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "dC9pN",
+                          "name": "Price",
+                          "fill": "#2563EB",
+                          "content": "Shop now",
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "800"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ofge7",
+                          "name": "Add Button",
+                          "fill": "#0F172A",
+                          "cornerRadius": 999,
+                          "padding": [
+                            14,
+                            22
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Q6dUNC",
+                              "name": "Label",
+                              "fill": "#FFFFFF",
+                              "content": "Add",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "800"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "WbPz7",
+                  "name": "Service Pack Card",
+                  "width": "fill_container",
+                  "height": 320,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 28,
+                  "stroke": "#D8E2F3",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 15,
+                  "padding": 22,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "NYpH3",
+                      "name": "Service Pack Visual",
+                      "width": "fill_container",
+                      "height": 135,
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 135,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#EEF5FF",
+                            "position": 0
+                          },
+                          {
+                            "color": "#0F172A",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "cornerRadius": 20,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "rPyg3",
+                          "x": 82,
+                          "y": 24,
+                          "name": "Glow",
+                          "fill": "#FFFFFF99",
+                          "width": 128,
+                          "height": 84
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 16,
+                          "id": "qZUb2",
+                          "x": 124,
+                          "y": 44,
+                          "name": "Machine",
+                          "fill": "#020817",
+                          "width": 108,
+                          "height": 58
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 6,
+                          "id": "S2AyZ",
+                          "x": 144,
+                          "y": 58,
+                          "name": "Accent",
+                          "fill": "#38BDF8",
+                          "width": 68,
+                          "height": 12
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "w6fVA8",
+                      "name": "Service Pack Name",
+                      "fill": "#0F172A",
+                      "content": "Service Pack",
+                      "fontFamily": "Inter",
+                      "fontSize": 19,
+                      "fontWeight": "850"
+                    },
+                    {
+                      "type": "text",
+                      "id": "PizN1",
+                      "name": "Service Pack Desc",
+                      "fill": "#64748B",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Commercial-grade product for escalator maintenance teams.",
+                      "lineHeight": 1.1,
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mRKeL",
+                      "name": "Service Pack Action",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "I80kF",
+                          "name": "Price",
+                          "fill": "#2563EB",
+                          "content": "Shop now",
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "800"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "X82U5",
+                          "name": "Add Button",
+                          "fill": "#0F172A",
+                          "cornerRadius": 999,
+                          "padding": [
+                            14,
+                            22
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "baxca",
+                              "name": "Label",
+                              "fill": "#FFFFFF",
+                              "content": "Add",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "800"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "O6QpsJ",
+          "name": "Buying Journey",
+          "width": "fill_container",
+          "height": 430,
+          "fill": "#020617",
+          "gap": 24,
+          "padding": [
+            62,
+            66
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "vH8Nr",
+              "name": "Discover Step",
+              "width": "fill_container",
+              "fill": "#FFFFFF10",
+              "cornerRadius": 30,
+              "stroke": "#FFFFFF1F",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "gap": 18,
+              "padding": 30,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "CqAkR",
+                  "name": "Number",
+                  "fill": "#38BDF8",
+                  "content": "01",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "900"
+                },
+                {
+                  "type": "text",
+                  "id": "bZ7lH",
+                  "name": "Title",
+                  "fill": "#FFFFFF",
+                  "content": "Discover",
+                  "fontFamily": "Inter",
+                  "fontSize": 30,
+                  "fontWeight": "850"
+                },
+                {
+                  "type": "text",
+                  "id": "Ydpvo",
+                  "name": "Body",
+                  "fill": "#CBD5E1",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "A fast ecommerce flow that makes technical products feel easy to buy.",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "lMd31",
+              "name": "Choose Step",
+              "width": "fill_container",
+              "fill": "#FFFFFF10",
+              "cornerRadius": 30,
+              "stroke": "#FFFFFF1F",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "gap": 18,
+              "padding": 30,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "j3fzl",
+                  "name": "Number",
+                  "fill": "#38BDF8",
+                  "content": "02",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "900"
+                },
+                {
+                  "type": "text",
+                  "id": "sifQo",
+                  "name": "Title",
+                  "fill": "#FFFFFF",
+                  "content": "Choose",
+                  "fontFamily": "Inter",
+                  "fontSize": 30,
+                  "fontWeight": "850"
+                },
+                {
+                  "type": "text",
+                  "id": "Q4hYos",
+                  "name": "Body",
+                  "fill": "#CBD5E1",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "A fast ecommerce flow that makes technical products feel easy to buy.",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "WMx1B",
+              "name": "Checkout Step",
+              "width": "fill_container",
+              "fill": "#FFFFFF10",
+              "cornerRadius": 30,
+              "stroke": "#FFFFFF1F",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "gap": 18,
+              "padding": 30,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "UMkoa",
+                  "name": "Number",
+                  "fill": "#38BDF8",
+                  "content": "03",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "900"
+                },
+                {
+                  "type": "text",
+                  "id": "hGGnO",
+                  "name": "Title",
+                  "fill": "#FFFFFF",
+                  "content": "Checkout",
+                  "fontFamily": "Inter",
+                  "fontSize": 30,
+                  "fontWeight": "850"
+                },
+                {
+                  "type": "text",
+                  "id": "nClCD",
+                  "name": "Body",
+                  "fill": "#CBD5E1",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "A fast ecommerce flow that makes technical products feel easy to buy.",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "500"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "jAbJ4",
+          "name": "About Dark Split",
+          "width": "fill_container",
+          "height": 500,
+          "fill": "#07111F",
+          "gap": 58,
+          "padding": [
+            72,
+            66
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "ggAT1",
+              "name": "About Title",
+              "fill": "#FFFFFF",
+              "textGrowth": "fixed-width",
+              "width": 560,
+              "content": "More energy, more product focus, more tech-store feeling.",
+              "lineHeight": 1.1,
+              "fontFamily": "Inter",
+              "fontSize": 46,
+              "fontWeight": "850"
+            },
+            {
+              "type": "text",
+              "id": "UuJsB",
+              "name": "About Body",
+              "fill": "#CBD5E1",
+              "textGrowth": "fixed-width",
+              "width": 620,
+              "content": "The most dramatic and conversion-focused alternative with stronger contrast and a marketplace-like product rail.",
+              "lineHeight": 1.1,
+              "fontFamily": "Inter",
+              "fontSize": 19,
+              "fontWeight": "500"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "qi4M3",
+          "name": "Support CTA",
+          "width": "fill_container",
+          "height": 340,
+          "fill": "#FFFFFF",
+          "padding": [
+            60,
+            66
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "pLxAl",
+              "name": "Support Title",
+              "fill": "#0F172A",
+              "textGrowth": "fixed-width",
+              "width": 650,
+              "content": "Support helps customers choose the right cleaning setup.",
+              "lineHeight": 1.1,
+              "fontFamily": "Inter",
+              "fontSize": 42,
+              "fontWeight": "850"
+            },
+            {
+              "type": "frame",
+              "id": "e8CH42",
+              "name": "Open support Button",
+              "fill": "#0F172A",
+              "cornerRadius": 999,
+              "padding": [
+                14,
+                22
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "s6wfNL",
+                  "name": "Label",
+                  "fill": "#FFFFFF",
+                  "content": "Open support",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "800"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "S3hrkZ",
+          "name": "Footer",
+          "width": "fill_container",
+          "height": 210,
+          "fill": "#020617",
+          "padding": [
+            42,
+            54
+          ],
+          "justifyContent": "space_between",
+          "children": [
+            {
+              "type": "frame",
+              "id": "dIaOl",
+              "name": "Footer Brand",
+              "width": 390,
+              "layout": "vertical",
+              "gap": 14,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "K2kRjz",
+                  "name": "Footer Logo",
+                  "fill": "#FFFFFF",
+                  "content": "ESCALATOR CLEANING",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "850"
+                },
+                {
+                  "type": "text",
+                  "id": "bxg97",
+                  "name": "Footer Text",
+                  "fill": "#94A3B8",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Machines, brush kits, detergents, pickup, delivery, and expert support for commercial escalator care.",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "GuHka",
+              "name": "Footer Links",
+              "gap": 62,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "qndvQ",
+                  "name": "Products",
+                  "width": 130,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "l69LY",
+                      "name": "Products Title",
+                      "fill": "#FFFFFF",
+                      "content": "Products",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "800"
+                    },
+                    {
+                      "type": "text",
+                      "id": "t9iTj",
+                      "name": "Catalog",
+                      "fill": "#94A3B8",
+                      "content": "Catalog",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "weFQV",
+                      "name": "Delivery",
+                      "fill": "#94A3B8",
+                      "content": "Delivery",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "yikQ6",
+                      "name": "Warranty",
+                      "fill": "#94A3B8",
+                      "content": "Warranty",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "lhD4L",
+                  "name": "Support",
+                  "width": 130,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "JukGl",
+                      "name": "Support Title",
+                      "fill": "#FFFFFF",
+                      "content": "Support",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "800"
+                    },
+                    {
+                      "type": "text",
+                      "id": "HQOty",
+                      "name": "Catalog",
+                      "fill": "#94A3B8",
+                      "content": "Catalog",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "aUw25",
+                      "name": "Delivery",
+                      "fill": "#94A3B8",
+                      "content": "Delivery",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "mUi6E",
+                      "name": "Warranty",
+                      "fill": "#94A3B8",
+                      "content": "Warranty",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "PpFpK",
+                  "name": "Contact",
+                  "width": 130,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "yIYjh",
+                      "name": "Contact Title",
+                      "fill": "#FFFFFF",
+                      "content": "Contact",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "800"
+                    },
+                    {
+                      "type": "text",
+                      "id": "PrlMQ",
+                      "name": "Catalog",
+                      "fill": "#94A3B8",
+                      "content": "Catalog",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "LNQD8",
+                      "name": "Delivery",
+                      "fill": "#94A3B8",
+                      "content": "Delivery",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "pHvbX",
+                      "name": "Warranty",
+                      "fill": "#94A3B8",
+                      "content": "Warranty",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fileToken": "7ec8c9da-2641-46f1-8201-81ad313eba67"
+}

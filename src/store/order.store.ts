@@ -1,0 +1,1 @@
+import { atom } from 'jotai';import type { IOrder } from '@/types/commerce';export const activeOrderAtom=atom<IOrder|null>(null);export const orderLoadingAtom=atom(false);export const deliveryInfoAtom=atom({firstName:'',lastName:'',email:'',phone:'',address:'',description:''});export const orderTotalAtom=atom(get=>get(activeOrderAtom)?.totalAmount||0);

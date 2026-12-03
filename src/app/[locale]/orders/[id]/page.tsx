@@ -1,0 +1,1 @@
+export async function generateStaticParams(){return[{locale:'mn',id:'placeholder'},{locale:'en',id:'placeholder'}]}export default async function Page(){return <div className='container py-20'>Order detail loads from account page.</div>}

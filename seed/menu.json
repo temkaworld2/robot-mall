@@ -1,0 +1,98 @@
+[
+  {
+    "label": "????",
+    "url": "/",
+    "order": 1,
+    "kind": "header",
+    "translations": [
+      {
+        "language": "en",
+        "title": "Home"
+      }
+    ]
+  },
+  {
+    "label": "????????????",
+    "url": "/products",
+    "order": 2,
+    "kind": "header",
+    "translations": [
+      {
+        "language": "en",
+        "title": "Products"
+      }
+    ]
+  },
+  {
+    "label": "?????? ?????",
+    "url": "/about",
+    "order": 3,
+    "kind": "header",
+    "translations": [
+      {
+        "language": "en",
+        "title": "About"
+      }
+    ]
+  },
+  {
+    "label": "???????",
+    "url": "/support",
+    "order": 4,
+    "kind": "header",
+    "translations": [
+      {
+        "language": "en",
+        "title": "Support"
+      }
+    ]
+  },
+  {
+    "label": "??????",
+    "url": "/contact",
+    "order": 5,
+    "kind": "header",
+    "translations": [
+      {
+        "language": "en",
+        "title": "Contact"
+      }
+    ]
+  },
+  {
+    "label": "????",
+    "url": "/",
+    "order": 1,
+    "kind": "footer",
+    "translations": [
+      {
+        "language": "en",
+        "title": "Home"
+      }
+    ]
+  },
+  {
+    "label": "????????????",
+    "url": "/products",
+    "order": 2,
+    "kind": "footer",
+    "translations": [
+      {
+        "language": "en",
+        "title": "Products"
+      }
+    ]
+  },
+  {
+    "label": "???????",
+    "url": "/support",
+    "order": 3,
+    "kind": "footer",
+    "translations": [
+      {
+        "language": "en",
+        "title": "Support"
+      }
+    ]
+  }
+]

@@ -1,0 +1,2156 @@
+{
+  "site": "www.pudurobotics.com",
+  "start_url": "https://www.pudurobotics.com/en",
+  "audited_at": "2026-10-06T11:59:44.745Z",
+  "locales": [
+    "en",
+    "zh-hk",
+    "jp",
+    "de",
+    "es",
+    "kr",
+    "fr",
+    "it"
+  ],
+  "audited_pages": [
+    {
+      "url": "https://www.pudurobotics.com/en",
+      "pathname": "/en",
+      "title": "Pudu Robotics | AI-driven Service Robotics for Industrial & Commercial Delivery and Cleaning",
+      "description": "Pudu Robotics leads the industry in professional service robot engineering with groundbreaking AI & Navigation Technologies. Discover intelligent serving robots and cleaning robotics solutions for hospitality, retail, healthcare, industrial sectors, and more. PUDU is Trusted worldwide for superior performance and 24/7 support.",
+      "locale": "en",
+      "html_lang": "en",
+      "headings": [
+        "Commercial Cleaning Robots",
+        "Industrial Delivery Robots",
+        "Commercial Delivery Robots",
+        "Embodied AI Robot",
+        "Industries"
+      ],
+      "cta_labels": [
+        "News",
+        "Events",
+        "Download",
+        "Online Repair Request",
+        "Service Plan",
+        "Submit a Vulnerability",
+        "Contact Us",
+        "Privacy Policy",
+        "Sitemap",
+        "Learn More"
+      ],
+      "text_blocks": [],
+      "links": [
+        {
+          "url": "https://www.pudurobotics.com/en/news",
+          "label": "News",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/events",
+          "label": "Events",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/download",
+          "label": "Download",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/support/fault-reporting",
+          "label": "Online Repair Request",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/pudu-care",
+          "label": "Service Plan",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/support/vulnerability-report",
+          "label": "Submit a Vulnerability",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/contact-us",
+          "label": "Contact Us",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/privacy",
+          "label": "Privacy Policy",
+          "source": "footer"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/sitemap",
+          "label": "Sitemap",
+          "source": "footer"
+        },
+        {
+          "url": "https://www.pudurobotics.com/products",
+          "label": "Learn More",
+          "source": "content"
+        }
+      ],
+      "contact": {
+        "emails": [],
+        "phones": [
+          "20260831",
+          "9118206",
+          "2424-36023",
+          "1983-528",
+          "7592942",
+          "6334235",
+          "0791200",
+          "4141216"
+        ]
+      },
+      "source": "seed"
+    },
+    {
+      "url": "https://www.pudurobotics.com/en/news",
+      "pathname": "/en/news",
+      "title": "Pudu Robotics News & Blog: Updates, Events and Industry Insights",
+      "description": "Explore Pudu Robotics news, events and blog content covering service robotics, AI innovation and the latest industry developments.",
+      "locale": "en",
+      "html_lang": "en",
+      "headings": [
+        "News & Insights"
+      ],
+      "cta_labels": [
+        "News",
+        "Events",
+        "Download",
+        "Online Repair Request",
+        "Service Plan",
+        "Submit a Vulnerability",
+        "Contact Us",
+        "Sitemap",
+        "Privacy Policy"
+      ],
+      "text_blocks": [
+        "Copyright © 2026 Pudu Robotics All Rights Reserved. Privacy Policy Sitemap"
+      ],
+      "links": [
+        {
+          "url": "https://www.pudurobotics.com/en/news",
+          "label": "News",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/events",
+          "label": "Events",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/download",
+          "label": "Download",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/support/fault-reporting",
+          "label": "Online Repair Request",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/pudu-care",
+          "label": "Service Plan",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/support/vulnerability-report",
+          "label": "Submit a Vulnerability",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/contact-us",
+          "label": "Contact Us",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/sitemap",
+          "label": "Sitemap",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/privacy",
+          "label": "Privacy Policy",
+          "source": "content"
+        }
+      ],
+      "contact": {
+        "emails": [],
+        "phones": [
+          "20260831",
+          "9118206",
+          "1983-528",
+          "7592942",
+          "20260820",
+          "20260609"
+        ]
+      },
+      "source": "content"
+    },
+    {
+      "url": "https://www.pudurobotics.com/zh-HK/news",
+      "pathname": "/zh-HK/news",
+      "title": "News & Insights – Robotic Solutions",
+      "description": "新聞資訊",
+      "locale": "zh-hk",
+      "html_lang": "zh-HK",
+      "headings": [
+        "News & Insights"
+      ],
+      "cta_labels": [
+        "新聞",
+        "活動",
+        "下載",
+        "我要報修",
+        "提交漏洞",
+        "聯絡我們",
+        "網站地圖",
+        "私隱政策"
+      ],
+      "text_blocks": [
+        "Copyright © 2026 Pudu Robotics All Rights Reserved. 私隱政策 網站地圖"
+      ],
+      "links": [
+        {
+          "url": "https://www.pudurobotics.com/zh-HK/news",
+          "label": "新聞",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/zh-HK/events",
+          "label": "活動",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/zh-HK/download",
+          "label": "下載",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/zh-HK/support/fault-reporting",
+          "label": "我要報修",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/zh-HK/support/vulnerability-report",
+          "label": "提交漏洞",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/zh-HK/contact-us",
+          "label": "聯絡我們",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/zh-HK/sitemap",
+          "label": "網站地圖",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/privacy",
+          "label": "私隱政策",
+          "source": "content"
+        }
+      ],
+      "contact": {
+        "emails": [],
+        "phones": [
+          "20260831",
+          "9118206",
+          "1983-528",
+          "7592942",
+          "19608274"
+        ]
+      },
+      "source": "content"
+    },
+    {
+      "url": "https://www.pudurobotics.com/jp/news",
+      "pathname": "/jp/news",
+      "title": "News & Insights – Robotic Solutions",
+      "description": "ニュース提供",
+      "locale": "jp",
+      "html_lang": "jp",
+      "headings": [
+        "News & Insights"
+      ],
+      "cta_labels": [
+        "ニュース",
+        "イベント",
+        "ダウンロード",
+        "修理",
+        "付加価値サービス",
+        "脆弱性を報告",
+        "お問い合わせ",
+        "サイトマップ",
+        "プライバシーポリシー"
+      ],
+      "text_blocks": [
+        "Copyright © 2026 Pudu Robotics All Rights Reserved. プライバシーポリシー サイトマップ"
+      ],
+      "links": [
+        {
+          "url": "https://www.pudurobotics.com/jp/news",
+          "label": "ニュース",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/jp/events",
+          "label": "イベント",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/jp/download",
+          "label": "ダウンロード",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/jp/support/fault-reporting",
+          "label": "修理",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/jp/pudu-care",
+          "label": "付加価値サービス",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/jp/support/vulnerability-report",
+          "label": "脆弱性を報告",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/jp/contact-us",
+          "label": "お問い合わせ",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/jp/sitemap",
+          "label": "サイトマップ",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/privacy",
+          "label": "プライバシーポリシー",
+          "source": "content"
+        }
+      ],
+      "contact": {
+        "emails": [],
+        "phones": [
+          "20260831",
+          "9118206",
+          "1983-528",
+          "7592942",
+          "20260828",
+          "20260827",
+          "20260512"
+        ]
+      },
+      "source": "content"
+    },
+    {
+      "url": "https://www.pudurobotics.com/de/news",
+      "pathname": "/de/news",
+      "title": "News & Insights - Robotic Solutions",
+      "description": "Pressemitteilung",
+      "locale": "de",
+      "html_lang": "de",
+      "headings": [
+        "News & Insights"
+      ],
+      "cta_labels": [
+        "News",
+        "Veranstaltungen",
+        "Downloads",
+        "Reparatur",
+        "Sicherheitslücke melden",
+        "Kontakt",
+        "Sitemap",
+        "Datenschutz"
+      ],
+      "text_blocks": [
+        "Copyright © 2026 Pudu Robotics All Rights Reserved. Datenschutz Sitemap"
+      ],
+      "links": [
+        {
+          "url": "https://www.pudurobotics.com/de/news",
+          "label": "News",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/de/events",
+          "label": "Veranstaltungen",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/de/download",
+          "label": "Downloads",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/de/support/fault-reporting",
+          "label": "Reparatur",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/de/support/vulnerability-report",
+          "label": "Sicherheitslücke melden",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/de/contact-us",
+          "label": "Kontakt",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/de/sitemap",
+          "label": "Sitemap",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/privacy",
+          "label": "Datenschutz",
+          "source": "content"
+        }
+      ],
+      "contact": {
+        "emails": [],
+        "phones": [
+          "20260831",
+          "9118206",
+          "1983-528",
+          "7592942",
+          "19608274"
+        ]
+      },
+      "source": "content"
+    },
+    {
+      "url": "https://www.pudurobotics.com/es/news",
+      "pathname": "/es/news",
+      "title": "News & Insights – Robotic Solutions",
+      "description": "Aviso de prensa",
+      "locale": "es",
+      "html_lang": "es",
+      "headings": [
+        "News & Insights"
+      ],
+      "cta_labels": [
+        "Noticias",
+        "Eventos",
+        "Descargar",
+        "Reparación",
+        "Informar de una vulnerabilidad",
+        "Contáctenos",
+        "Mapa del sitio",
+        "Política de privacidad"
+      ],
+      "text_blocks": [
+        "Informar de una vulnerabilidad",
+        "Copyright © 2026 Pudu Robotics All Rights Reserved. Política de privacidad Mapa del sitio"
+      ],
+      "links": [
+        {
+          "url": "https://www.pudurobotics.com/es/news",
+          "label": "Noticias",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/es/events",
+          "label": "Eventos",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/es/download",
+          "label": "Descargar",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/es/support/fault-reporting",
+          "label": "Reparación",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/es/support/vulnerability-report",
+          "label": "Informar de una vulnerabilidad",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/es/contact-us",
+          "label": "Contáctenos",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/es/sitemap",
+          "label": "Mapa del sitio",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/privacy",
+          "label": "Política de privacidad",
+          "source": "content"
+        }
+      ],
+      "contact": {
+        "emails": [],
+        "phones": [
+          "20260831",
+          "9118206",
+          "1983-528",
+          "7592942",
+          "20260609",
+          "19608274"
+        ]
+      },
+      "source": "content"
+    },
+    {
+      "url": "https://www.pudurobotics.com/kr/news",
+      "pathname": "/kr/news",
+      "title": "News & Insights – Robotic Solutions",
+      "description": "뉴스 발표",
+      "locale": "kr",
+      "html_lang": "kr",
+      "headings": [
+        "News & Insights"
+      ],
+      "cta_labels": [
+        "뉴스룸",
+        "이벤트",
+        "다운로드",
+        "수리",
+        "취약점 제보",
+        "문의",
+        "사이트맵",
+        "개인정보 처리방침"
+      ],
+      "text_blocks": [
+        "Copyright © 2026 Pudu Robotics All Rights Reserved. 개인정보 처리방침 사이트맵"
+      ],
+      "links": [
+        {
+          "url": "https://www.pudurobotics.com/kr/news",
+          "label": "뉴스룸",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/kr/events",
+          "label": "이벤트",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/kr/download",
+          "label": "다운로드",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/kr/support/fault-reporting",
+          "label": "수리",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/kr/support/vulnerability-report",
+          "label": "취약점 제보",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/kr/contact-us",
+          "label": "문의",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/kr/sitemap",
+          "label": "사이트맵",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/privacy",
+          "label": "개인정보 처리방침",
+          "source": "content"
+        }
+      ],
+      "contact": {
+        "emails": [],
+        "phones": [
+          "20260831",
+          "9118206",
+          "1983-528",
+          "7592942"
+        ]
+      },
+      "source": "content"
+    },
+    {
+      "url": "https://www.pudurobotics.com/fr/news",
+      "pathname": "/fr/news",
+      "title": "News & Insights – Robotic Solutions",
+      "description": "Avis aux médias concernant nos actualités",
+      "locale": "fr",
+      "html_lang": "fr",
+      "headings": [
+        "News & Insights"
+      ],
+      "cta_labels": [
+        "Actualités",
+        "Événements",
+        "Téléchargement",
+        "Réparation",
+        "Signaler une vulnérabilité",
+        "Nous contacter",
+        "Plan du site",
+        "Politique de confidentialité de Pudu Robotics"
+      ],
+      "text_blocks": [
+        "Copyright © 2026 Pudu Robotics All Rights Reserved. Politique de confidentialité de Pudu Robotics Plan du site"
+      ],
+      "links": [
+        {
+          "url": "https://www.pudurobotics.com/fr/news",
+          "label": "Actualités",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/fr/events",
+          "label": "Événements",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/fr/download",
+          "label": "Téléchargement",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/fr/support/fault-reporting",
+          "label": "Réparation",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/fr/support/vulnerability-report",
+          "label": "Signaler une vulnérabilité",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/fr/contact-us",
+          "label": "Nous contacter",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/fr/sitemap",
+          "label": "Plan du site",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/privacy",
+          "label": "Politique de confidentialité de Pudu Robotics",
+          "source": "content"
+        }
+      ],
+      "contact": {
+        "emails": [],
+        "phones": [
+          "20260831",
+          "9118206",
+          "1983-528",
+          "7592942",
+          "19608274"
+        ]
+      },
+      "source": "content"
+    },
+    {
+      "url": "https://www.pudurobotics.com/it/news",
+      "pathname": "/it/news",
+      "title": "News & Insights – Robotic Solutions",
+      "description": "Bacheca notizie",
+      "locale": "it",
+      "html_lang": "it",
+      "headings": [
+        "News & Insights"
+      ],
+      "cta_labels": [
+        "Notizie",
+        "Eventi",
+        "Download",
+        "Riparazioni",
+        "Segnala una vulnerabilità",
+        "Contattateci",
+        "Mappa del sito",
+        "Politica sulla privacy"
+      ],
+      "text_blocks": [
+        "Copyright © 2026 Pudu Robotics All Rights Reserved. Politica sulla privacy Mappa del sito"
+      ],
+      "links": [
+        {
+          "url": "https://www.pudurobotics.com/it/news",
+          "label": "Notizie",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/it/events",
+          "label": "Eventi",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/it/download",
+          "label": "Download",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/it/support/fault-reporting",
+          "label": "Riparazioni",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/it/support/vulnerability-report",
+          "label": "Segnala una vulnerabilità",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/it/contact-us",
+          "label": "Contattateci",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/it/sitemap",
+          "label": "Mappa del sito",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/privacy",
+          "label": "Politica sulla privacy",
+          "source": "content"
+        }
+      ],
+      "contact": {
+        "emails": [],
+        "phones": [
+          "20260831",
+          "9118206",
+          "1983-528",
+          "7592942",
+          "19608274"
+        ]
+      },
+      "source": "content"
+    },
+    {
+      "url": "https://www.pudurobotics.com/en/products",
+      "pathname": "/en/products",
+      "title": "AI-powered Commercial & Industrial Cleaning and Delivery Robots | PUDU Robotics",
+      "description": "Explore Pudu Robotics' innovative range of commercial cleaning robots, indoor delivery robots, and the PUDU X-Lab Series AI-powered robots. Find advanced AI robots for sale — designed to boost efficiency in hospitality, retail, industrial, healthcare, and business operations.",
+      "locale": "en",
+      "html_lang": "en",
+      "headings": [],
+      "cta_labels": [
+        "News",
+        "Events",
+        "Download",
+        "Online Repair Request",
+        "Service Plan",
+        "Submit a Vulnerability",
+        "Contact Us",
+        "Accessories",
+        "Sitemap",
+        "Privacy Policy"
+      ],
+      "text_blocks": [
+        "Copyright © 2026 Pudu Robotics All Rights Reserved. Privacy Policy Sitemap"
+      ],
+      "links": [
+        {
+          "url": "https://www.pudurobotics.com/en/news",
+          "label": "News",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/events",
+          "label": "Events",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/download",
+          "label": "Download",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/support/fault-reporting",
+          "label": "Online Repair Request",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/pudu-care",
+          "label": "Service Plan",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/support/vulnerability-report",
+          "label": "Submit a Vulnerability",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/contact-us",
+          "label": "Contact Us",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/accessory",
+          "label": "Accessories",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/sitemap",
+          "label": "Sitemap",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/privacy",
+          "label": "Privacy Policy",
+          "source": "content"
+        }
+      ],
+      "contact": {
+        "emails": [],
+        "phones": [
+          "0791200",
+          "20260831",
+          "9017049",
+          "9118206",
+          "1983-528",
+          "7592942",
+          "900-1200",
+          "(9687-12916"
+        ]
+      },
+      "source": "content"
+    },
+    {
+      "url": "https://www.pudurobotics.com/zh-HK/products",
+      "pathname": "/zh-HK/products",
+      "title": "產品 - 普渡",
+      "description": "普渡產品",
+      "locale": "zh-hk",
+      "html_lang": "zh-HK",
+      "headings": [],
+      "cta_labels": [
+        "新聞",
+        "活動",
+        "下載",
+        "我要報修",
+        "提交漏洞",
+        "聯絡我們",
+        "配件",
+        "網站地圖",
+        "私隱政策"
+      ],
+      "text_blocks": [
+        "Copyright © 2026 Pudu Robotics All Rights Reserved. 私隱政策 網站地圖"
+      ],
+      "links": [
+        {
+          "url": "https://www.pudurobotics.com/zh-HK/news",
+          "label": "新聞",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/zh-HK/events",
+          "label": "活動",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/zh-HK/download",
+          "label": "下載",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/zh-HK/support/fault-reporting",
+          "label": "我要報修",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/zh-HK/support/vulnerability-report",
+          "label": "提交漏洞",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/zh-HK/contact-us",
+          "label": "聯絡我們",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/zh-HK/accessory",
+          "label": "配件",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/zh-HK/sitemap",
+          "label": "網站地圖",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/privacy",
+          "label": "私隱政策",
+          "source": "content"
+        }
+      ],
+      "contact": {
+        "emails": [],
+        "phones": [
+          "0791200",
+          "20260831",
+          "9017049",
+          "9118206",
+          "1983-528",
+          "7592942",
+          "900-1200",
+          "(9687-12916"
+        ]
+      },
+      "source": "content"
+    },
+    {
+      "url": "https://www.pudurobotics.com/jp/products",
+      "pathname": "/jp/products",
+      "title": "製品 - PUDU",
+      "description": "PUDU製品",
+      "locale": "jp",
+      "html_lang": "jp",
+      "headings": [],
+      "cta_labels": [
+        "ニュース",
+        "イベント",
+        "ダウンロード",
+        "修理",
+        "付加価値サービス",
+        "脆弱性を報告",
+        "お問い合わせ",
+        "アクセサリー",
+        "サイトマップ",
+        "プライバシーポリシー"
+      ],
+      "text_blocks": [
+        "Copyright © 2026 Pudu Robotics All Rights Reserved. プライバシーポリシー サイトマップ"
+      ],
+      "links": [
+        {
+          "url": "https://www.pudurobotics.com/jp/news",
+          "label": "ニュース",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/jp/events",
+          "label": "イベント",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/jp/download",
+          "label": "ダウンロード",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/jp/support/fault-reporting",
+          "label": "修理",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/jp/pudu-care",
+          "label": "付加価値サービス",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/jp/support/vulnerability-report",
+          "label": "脆弱性を報告",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/jp/contact-us",
+          "label": "お問い合わせ",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/jp/accessory",
+          "label": "アクセサリー",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/jp/sitemap",
+          "label": "サイトマップ",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/privacy",
+          "label": "プライバシーポリシー",
+          "source": "content"
+        }
+      ],
+      "contact": {
+        "emails": [],
+        "phones": [
+          "0791200",
+          "20260831",
+          "9017049",
+          "9118206",
+          "1983-528",
+          "7592942",
+          "900-1200",
+          "(9687-12916"
+        ]
+      },
+      "source": "content"
+    },
+    {
+      "url": "https://www.pudurobotics.com/de/products",
+      "pathname": "/de/products",
+      "title": "Produkte - PUDU",
+      "description": "PUDU-Produkte",
+      "locale": "de",
+      "html_lang": "de",
+      "headings": [],
+      "cta_labels": [
+        "News",
+        "Veranstaltungen",
+        "Downloads",
+        "Reparatur",
+        "Sicherheitslücke melden",
+        "Kontakt",
+        "Zubehör",
+        "Sitemap",
+        "Datenschutz"
+      ],
+      "text_blocks": [
+        "Copyright © 2026 Pudu Robotics All Rights Reserved. Datenschutz Sitemap"
+      ],
+      "links": [
+        {
+          "url": "https://www.pudurobotics.com/de/news",
+          "label": "News",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/de/events",
+          "label": "Veranstaltungen",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/de/download",
+          "label": "Downloads",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/de/support/fault-reporting",
+          "label": "Reparatur",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/de/support/vulnerability-report",
+          "label": "Sicherheitslücke melden",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/de/contact-us",
+          "label": "Kontakt",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/de/accessory",
+          "label": "Zubehör",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/de/sitemap",
+          "label": "Sitemap",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/privacy",
+          "label": "Datenschutz",
+          "source": "content"
+        }
+      ],
+      "contact": {
+        "emails": [],
+        "phones": [
+          "0791200",
+          "20260831",
+          "9017049",
+          "9118206",
+          "1983-528",
+          "7592942",
+          "900-1200",
+          "(9687-12916"
+        ]
+      },
+      "source": "content"
+    },
+    {
+      "url": "https://www.pudurobotics.com/es/products",
+      "pathname": "/es/products",
+      "title": "Productos: PUDU",
+      "description": "Productos de PUDU",
+      "locale": "es",
+      "html_lang": "es",
+      "headings": [],
+      "cta_labels": [
+        "Noticias",
+        "Eventos",
+        "Descargar",
+        "Reparación",
+        "Informar de una vulnerabilidad",
+        "Contáctenos",
+        "Accesorios",
+        "Mapa del sitio",
+        "Política de privacidad"
+      ],
+      "text_blocks": [
+        "Informar de una vulnerabilidad",
+        "Copyright © 2026 Pudu Robotics All Rights Reserved. Política de privacidad Mapa del sitio"
+      ],
+      "links": [
+        {
+          "url": "https://www.pudurobotics.com/es/news",
+          "label": "Noticias",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/es/events",
+          "label": "Eventos",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/es/download",
+          "label": "Descargar",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/es/support/fault-reporting",
+          "label": "Reparación",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/es/support/vulnerability-report",
+          "label": "Informar de una vulnerabilidad",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/es/contact-us",
+          "label": "Contáctenos",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/es/accessory",
+          "label": "Accesorios",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/es/sitemap",
+          "label": "Mapa del sitio",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/privacy",
+          "label": "Política de privacidad",
+          "source": "content"
+        }
+      ],
+      "contact": {
+        "emails": [],
+        "phones": [
+          "0791200",
+          "20260831",
+          "9017049",
+          "9118206",
+          "1983-528",
+          "7592942"
+        ]
+      },
+      "source": "content"
+    },
+    {
+      "url": "https://www.pudurobotics.com/kr/products",
+      "pathname": "/kr/products",
+      "title": "제품 - PUDU",
+      "description": "PUDU 제품",
+      "locale": "kr",
+      "html_lang": "kr",
+      "headings": [],
+      "cta_labels": [
+        "뉴스룸",
+        "이벤트",
+        "다운로드",
+        "수리",
+        "취약점 제보",
+        "문의",
+        "액세서리",
+        "사이트맵",
+        "개인정보 처리방침"
+      ],
+      "text_blocks": [
+        "Copyright © 2026 Pudu Robotics All Rights Reserved. 개인정보 처리방침 사이트맵"
+      ],
+      "links": [
+        {
+          "url": "https://www.pudurobotics.com/kr/news",
+          "label": "뉴스룸",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/kr/events",
+          "label": "이벤트",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/kr/download",
+          "label": "다운로드",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/kr/support/fault-reporting",
+          "label": "수리",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/kr/support/vulnerability-report",
+          "label": "취약점 제보",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/kr/contact-us",
+          "label": "문의",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/kr/accessory",
+          "label": "액세서리",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/kr/sitemap",
+          "label": "사이트맵",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/privacy",
+          "label": "개인정보 처리방침",
+          "source": "content"
+        }
+      ],
+      "contact": {
+        "emails": [],
+        "phones": [
+          "0791200",
+          "20260831",
+          "9017049",
+          "9118206",
+          "1983-528",
+          "7592942",
+          "900-1200",
+          "(9687-12916"
+        ]
+      },
+      "source": "content"
+    },
+    {
+      "url": "https://www.pudurobotics.com/fr/products",
+      "pathname": "/fr/products",
+      "title": "Produits - PUDU",
+      "description": "Produits PUDU",
+      "locale": "fr",
+      "html_lang": "fr",
+      "headings": [],
+      "cta_labels": [
+        "Actualités",
+        "Événements",
+        "Téléchargement",
+        "Réparation",
+        "Signaler une vulnérabilité",
+        "Nous contacter",
+        "Accessoires",
+        "Plan du site",
+        "Politique de confidentialité de Pudu Robotics"
+      ],
+      "text_blocks": [
+        "Robots de nettoyage commercial",
+        "Robots de livraison commerciale",
+        "Robots de livraison industrielle",
+        "Copyright © 2026 Pudu Robotics All Rights Reserved. Politique de confidentialité de Pudu Robotics Plan du site"
+      ],
+      "links": [
+        {
+          "url": "https://www.pudurobotics.com/fr/news",
+          "label": "Actualités",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/fr/events",
+          "label": "Événements",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/fr/download",
+          "label": "Téléchargement",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/fr/support/fault-reporting",
+          "label": "Réparation",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/fr/support/vulnerability-report",
+          "label": "Signaler une vulnérabilité",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/fr/contact-us",
+          "label": "Nous contacter",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/fr/accessory",
+          "label": "Accessoires",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/fr/sitemap",
+          "label": "Plan du site",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/privacy",
+          "label": "Politique de confidentialité de Pudu Robotics",
+          "source": "content"
+        }
+      ],
+      "contact": {
+        "emails": [],
+        "phones": [
+          "0791200",
+          "20260831",
+          "9017049",
+          "9118206",
+          "1983-528",
+          "7592942"
+        ]
+      },
+      "source": "content"
+    },
+    {
+      "url": "https://www.pudurobotics.com/it/products",
+      "pathname": "/it/products",
+      "title": "Prodotti – PUDU",
+      "description": "Prodotti PUDU",
+      "locale": "it",
+      "html_lang": "it",
+      "headings": [],
+      "cta_labels": [
+        "Notizie",
+        "Eventi",
+        "Download",
+        "Riparazioni",
+        "Segnala una vulnerabilità",
+        "Contattateci",
+        "Accessori",
+        "Mappa del sito",
+        "Politica sulla privacy"
+      ],
+      "text_blocks": [
+        "Robot per consegne commerciali",
+        "Robot per consegne industriali",
+        "Copyright © 2026 Pudu Robotics All Rights Reserved. Politica sulla privacy Mappa del sito"
+      ],
+      "links": [
+        {
+          "url": "https://www.pudurobotics.com/it/news",
+          "label": "Notizie",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/it/events",
+          "label": "Eventi",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/it/download",
+          "label": "Download",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/it/support/fault-reporting",
+          "label": "Riparazioni",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/it/support/vulnerability-report",
+          "label": "Segnala una vulnerabilità",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/it/contact-us",
+          "label": "Contattateci",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/it/accessory",
+          "label": "Accessori",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/it/sitemap",
+          "label": "Mappa del sito",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/privacy",
+          "label": "Politica sulla privacy",
+          "source": "content"
+        }
+      ],
+      "contact": {
+        "emails": [],
+        "phones": [
+          "0791200",
+          "20260831",
+          "9017049",
+          "9118206",
+          "1983-528",
+          "7592942"
+        ]
+      },
+      "source": "content"
+    },
+    {
+      "url": "https://www.pudurobotics.com/en/contact-us",
+      "pathname": "/en/contact-us",
+      "title": "Contact us - PUDU",
+      "description": "Contact us",
+      "locale": "en",
+      "html_lang": "en",
+      "headings": [
+        "Contact Us",
+        "Global Locations"
+      ],
+      "cta_labels": [
+        "News",
+        "Events",
+        "Download",
+        "Online Repair Request",
+        "Service Plan",
+        "Submit a Vulnerability",
+        "Contact Us",
+        "Privacy Policy",
+        "Sitemap"
+      ],
+      "text_blocks": [
+        "If you are interested in us, please fill in the form, and our local team will contact you as soon as possible.",
+        "Copyright © 2026 Pudu Robotics All Rights Reserved. Privacy Policy Sitemap"
+      ],
+      "links": [
+        {
+          "url": "https://www.pudurobotics.com/en/news",
+          "label": "News",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/events",
+          "label": "Events",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/download",
+          "label": "Download",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/support/fault-reporting",
+          "label": "Online Repair Request",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/pudu-care",
+          "label": "Service Plan",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/support/vulnerability-report",
+          "label": "Submit a Vulnerability",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/contact-us",
+          "label": "Contact Us",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/privacy",
+          "label": "Privacy Policy",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/en/sitemap",
+          "label": "Sitemap",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/privacy",
+          "label": "Privacy Policy",
+          "source": "content"
+        }
+      ],
+      "contact": {
+        "emails": [
+          "global_sales@pudutech.com",
+          "pr@pudutech.com",
+          "techservice@pudutech.com",
+          "security@pudutech.com",
+          "jiancha@pudutech.com"
+        ],
+        "phones": [
+          "20260831",
+          "9017049",
+          "9118206",
+          "1983-528",
+          "7592942",
+          "458831541928"
+        ]
+      },
+      "source": "content"
+    },
+    {
+      "url": "https://www.pudurobotics.com/zh-HK/contact-us",
+      "pathname": "/zh-HK/contact-us",
+      "title": "聯絡我們 - 普渡",
+      "description": "聯絡我們",
+      "locale": "zh-hk",
+      "html_lang": "zh-HK",
+      "headings": [
+        "Contact Us",
+        "全球辦事處"
+      ],
+      "cta_labels": [
+        "新聞",
+        "活動",
+        "下載",
+        "我要報修",
+        "提交漏洞",
+        "聯絡我們",
+        "私隱政策",
+        "網站地圖"
+      ],
+      "text_blocks": [
+        "如您對本公司感興趣，請填妥這份表格，我們的當地團隊會盡快聯絡您。",
+        "Copyright © 2026 Pudu Robotics All Rights Reserved. 私隱政策 網站地圖"
+      ],
+      "links": [
+        {
+          "url": "https://www.pudurobotics.com/zh-HK/news",
+          "label": "新聞",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/zh-HK/events",
+          "label": "活動",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/zh-HK/download",
+          "label": "下載",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/zh-HK/support/fault-reporting",
+          "label": "我要報修",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/zh-HK/support/vulnerability-report",
+          "label": "提交漏洞",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/zh-HK/contact-us",
+          "label": "聯絡我們",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/zh-HK/privacy",
+          "label": "私隱政策",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/zh-HK/sitemap",
+          "label": "網站地圖",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/privacy",
+          "label": "私隱政策",
+          "source": "content"
+        }
+      ],
+      "contact": {
+        "emails": [
+          "global_sales@pudutech.com",
+          "pr@pudutech.com",
+          "techservice@pudutech.com",
+          "security@pudutech.com",
+          "jiancha@pudutech.com"
+        ],
+        "phones": [
+          "20260831",
+          "9017049",
+          "9118206",
+          "1983-528",
+          "7592942",
+          "458831541928"
+        ]
+      },
+      "source": "content"
+    },
+    {
+      "url": "https://www.pudurobotics.com/jp/contact-us",
+      "pathname": "/jp/contact-us",
+      "title": "お問い合わせ - PUDU",
+      "description": "お問い合わせ先",
+      "locale": "jp",
+      "html_lang": "jp",
+      "headings": [
+        "Contact Us",
+        "Global Locations"
+      ],
+      "cta_labels": [
+        "ニュース",
+        "イベント",
+        "ダウンロード",
+        "修理",
+        "付加価値サービス",
+        "脆弱性を報告",
+        "お問い合わせ",
+        "プライバシーポリシー",
+        "サイトマップ"
+      ],
+      "text_blocks": [
+        "弊社の製品にご興味がございましたら、フォームにご記入ください。現地チームからすぐにご連絡いたします。",
+        "Copyright © 2026 Pudu Robotics All Rights Reserved. プライバシーポリシー サイトマップ"
+      ],
+      "links": [
+        {
+          "url": "https://www.pudurobotics.com/jp/news",
+          "label": "ニュース",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/jp/events",
+          "label": "イベント",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/jp/download",
+          "label": "ダウンロード",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/jp/support/fault-reporting",
+          "label": "修理",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/jp/pudu-care",
+          "label": "付加価値サービス",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/jp/support/vulnerability-report",
+          "label": "脆弱性を報告",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/jp/contact-us",
+          "label": "お問い合わせ",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/jp/privacy",
+          "label": "プライバシーポリシー",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/jp/sitemap",
+          "label": "サイトマップ",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/privacy",
+          "label": "プライバシーポリシー",
+          "source": "content"
+        }
+      ],
+      "contact": {
+        "emails": [
+          "jiancha@pudutech.com",
+          "global_sales@pudutech.com",
+          "pr@pudutech.com",
+          "techservice@pudutech.com",
+          "security@pudutech.com"
+        ],
+        "phones": [
+          "20260831",
+          "9017049",
+          "9118206",
+          "1983-528",
+          "7592942",
+          "458831541928",
+          "03-6262-8308",
+          "104-0042"
+        ]
+      },
+      "source": "content"
+    },
+    {
+      "url": "https://www.pudurobotics.com/de/contact-us",
+      "pathname": "/de/contact-us",
+      "title": "Kontakt - PUDU",
+      "description": "Kontakt",
+      "locale": "de",
+      "html_lang": "de",
+      "headings": [
+        "Contact Us",
+        "Global Locations"
+      ],
+      "cta_labels": [
+        "News",
+        "Veranstaltungen",
+        "Downloads",
+        "Reparatur",
+        "Sicherheitslücke melden",
+        "Kontakt",
+        "Datenschutz",
+        "Sitemap"
+      ],
+      "text_blocks": [
+        "Wenn Sie Interesse an uns und unseren Produkten haben, füllen Sie bitte das Formular aus. Unser Team vor Ort wird sich so schnell wie möglich mit Ihnen in Verbindung setzen.",
+        "Copyright © 2026 Pudu Robotics All Rights Reserved. Datenschutz Sitemap"
+      ],
+      "links": [
+        {
+          "url": "https://www.pudurobotics.com/de/news",
+          "label": "News",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/de/events",
+          "label": "Veranstaltungen",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/de/download",
+          "label": "Downloads",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/de/support/fault-reporting",
+          "label": "Reparatur",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/de/support/vulnerability-report",
+          "label": "Sicherheitslücke melden",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/de/contact-us",
+          "label": "Kontakt",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/de/privacy",
+          "label": "Datenschutz",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/de/sitemap",
+          "label": "Sitemap",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/privacy",
+          "label": "Datenschutz",
+          "source": "content"
+        }
+      ],
+      "contact": {
+        "emails": [
+          "global_sales@pudutech.com",
+          "pr@pudutech.com",
+          "techservice@pudutech.com",
+          "security@pudutech.com"
+        ],
+        "phones": [
+          "20260831",
+          "9017049",
+          "9118206",
+          "1983-528",
+          "7592942",
+          "458831541928"
+        ]
+      },
+      "source": "content"
+    },
+    {
+      "url": "https://www.pudurobotics.com/es/contact-us",
+      "pathname": "/es/contact-us",
+      "title": "Contacte con nosotros: PUDU",
+      "description": "Contacte con nosotros",
+      "locale": "es",
+      "html_lang": "es",
+      "headings": [
+        "Contact Us",
+        "Global Locations"
+      ],
+      "cta_labels": [
+        "Noticias",
+        "Eventos",
+        "Descargar",
+        "Reparación",
+        "Informar de una vulnerabilidad",
+        "Contáctenos",
+        "Política de privacidad",
+        "Mapa del sitio"
+      ],
+      "text_blocks": [
+        "Informar de una vulnerabilidad",
+        "Si le interesa nuestra empresa, rellene el formulario y nuestro equipo local se comunicará con usted lo antes posible.",
+        "Copyright © 2026 Pudu Robotics All Rights Reserved. Política de privacidad Mapa del sitio"
+      ],
+      "links": [
+        {
+          "url": "https://www.pudurobotics.com/es/news",
+          "label": "Noticias",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/es/events",
+          "label": "Eventos",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/es/download",
+          "label": "Descargar",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/es/support/fault-reporting",
+          "label": "Reparación",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/es/support/vulnerability-report",
+          "label": "Informar de una vulnerabilidad",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/es/contact-us",
+          "label": "Contáctenos",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/es/privacy",
+          "label": "Política de privacidad",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/es/sitemap",
+          "label": "Mapa del sitio",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/privacy",
+          "label": "Política de privacidad",
+          "source": "content"
+        }
+      ],
+      "contact": {
+        "emails": [
+          "global_sales@pudutech.com",
+          "pr@pudutech.com",
+          "techservice@pudutech.com",
+          "security@pudutech.com"
+        ],
+        "phones": [
+          "20260831",
+          "9017049",
+          "9118206",
+          "1983-528",
+          "7592942",
+          "458831541928"
+        ]
+      },
+      "source": "content"
+    },
+    {
+      "url": "https://www.pudurobotics.com/kr/contact-us",
+      "pathname": "/kr/contact-us",
+      "title": "문의 - PUDU",
+      "description": "문의",
+      "locale": "kr",
+      "html_lang": "kr",
+      "headings": [
+        "Contact Us",
+        "Global Locations"
+      ],
+      "cta_labels": [
+        "뉴스룸",
+        "이벤트",
+        "다운로드",
+        "수리",
+        "취약점 제보",
+        "문의",
+        "개인정보 처리방침",
+        "사이트맵"
+      ],
+      "text_blocks": [
+        "당사에 관심이 있으실 경우 양식을 작성해 주세요. 현지 팀을 통해 가능한 빠른 시점에 연락드리겠습니다.",
+        "Copyright © 2026 Pudu Robotics All Rights Reserved. 개인정보 처리방침 사이트맵"
+      ],
+      "links": [
+        {
+          "url": "https://www.pudurobotics.com/kr/news",
+          "label": "뉴스룸",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/kr/events",
+          "label": "이벤트",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/kr/download",
+          "label": "다운로드",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/kr/support/fault-reporting",
+          "label": "수리",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/kr/support/vulnerability-report",
+          "label": "취약점 제보",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/kr/contact-us",
+          "label": "문의",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/kr/privacy",
+          "label": "개인정보 처리방침",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/kr/sitemap",
+          "label": "사이트맵",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/privacy",
+          "label": "개인정보 처리방침",
+          "source": "content"
+        }
+      ],
+      "contact": {
+        "emails": [
+          "global_sales@pudutech.com",
+          "pr@pudutech.com",
+          "techservice@pudutech.com",
+          "security@pudutech.com",
+          "jiancha@pudutech.com"
+        ],
+        "phones": [
+          "20260831",
+          "9017049",
+          "9118206",
+          "1983-528",
+          "7592942",
+          "458831541928"
+        ]
+      },
+      "source": "content"
+    },
+    {
+      "url": "https://www.pudurobotics.com/fr/contact-us",
+      "pathname": "/fr/contact-us",
+      "title": "Contactez-nous - PUDU",
+      "description": "Contactez-nous",
+      "locale": "fr",
+      "html_lang": "fr",
+      "headings": [
+        "Contact Us",
+        "Global Locations"
+      ],
+      "cta_labels": [
+        "Actualités",
+        "Événements",
+        "Téléchargement",
+        "Réparation",
+        "Signaler une vulnérabilité",
+        "Nous contacter",
+        "Politique de confidentialité de Pudu Robotics",
+        "Plan du site"
+      ],
+      "text_blocks": [
+        "Si vous êtes intéressé par nous, veuillez remplir le formulaire et notre équipe locale vous contactera dès que possible.",
+        "Copyright © 2026 Pudu Robotics All Rights Reserved. Politique de confidentialité de Pudu Robotics Plan du site"
+      ],
+      "links": [
+        {
+          "url": "https://www.pudurobotics.com/fr/news",
+          "label": "Actualités",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/fr/events",
+          "label": "Événements",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/fr/download",
+          "label": "Téléchargement",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/fr/support/fault-reporting",
+          "label": "Réparation",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/fr/support/vulnerability-report",
+          "label": "Signaler une vulnérabilité",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/fr/contact-us",
+          "label": "Nous contacter",
+          "source": "nav"
+        },
+        {
+          "url": "https://www.pudurobotics.com/fr/privacy",
+          "label": "Politique de confidentialité de Pudu Robotics",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/fr/sitemap",
+          "label": "Plan du site",
+          "source": "locale"
+        },
+        {
+          "url": "https://www.pudurobotics.com/privacy",
+          "label": "Politique de confidentialité de Pudu Robotics",
+          "source": "content"
+        }
+      ],
+      "contact": {
+        "emails": [
+          "global_sales@pudutech.com",
+          "pr@pudutech.com",
+          "techservice@pudutech.com",
+          "security@pudutech.com"
+        ],
+        "phones": [
+          "20260831",
+          "9017049",
+          "9118206",
+          "1983-528",
+          "7592942",
+          "458831541928"
+        ]
+      },
+      "source": "content"
+    }
+  ],
+  "discovered_pages": [
+    "https://www.pudurobotics.com/en/news",
+    "https://www.pudurobotics.com/en/events",
+    "https://www.pudurobotics.com/en/download",
+    "https://www.pudurobotics.com/en/support/fault-reporting",
+    "https://www.pudurobotics.com/en/pudu-care",
+    "https://www.pudurobotics.com/en/support/vulnerability-report",
+    "https://www.pudurobotics.com/en/contact-us",
+    "https://www.pudurobotics.com/privacy",
+    "https://www.pudurobotics.com/en/sitemap",
+    "https://www.pudurobotics.com/products",
+    "https://www.pudurobotics.com/zh-HK/news",
+    "https://www.pudurobotics.com/zh-HK/events",
+    "https://www.pudurobotics.com/zh-HK/download",
+    "https://www.pudurobotics.com/zh-HK/support/fault-reporting",
+    "https://www.pudurobotics.com/zh-HK/support/vulnerability-report",
+    "https://www.pudurobotics.com/zh-HK/contact-us",
+    "https://www.pudurobotics.com/zh-HK/sitemap",
+    "https://www.pudurobotics.com/jp/news",
+    "https://www.pudurobotics.com/jp/events",
+    "https://www.pudurobotics.com/jp/download",
+    "https://www.pudurobotics.com/jp/support/fault-reporting",
+    "https://www.pudurobotics.com/jp/pudu-care",
+    "https://www.pudurobotics.com/jp/support/vulnerability-report",
+    "https://www.pudurobotics.com/jp/contact-us",
+    "https://www.pudurobotics.com/jp/sitemap",
+    "https://www.pudurobotics.com/de/news",
+    "https://www.pudurobotics.com/de/events",
+    "https://www.pudurobotics.com/de/download",
+    "https://www.pudurobotics.com/de/support/fault-reporting",
+    "https://www.pudurobotics.com/de/support/vulnerability-report",
+    "https://www.pudurobotics.com/de/contact-us",
+    "https://www.pudurobotics.com/de/sitemap",
+    "https://www.pudurobotics.com/es/news",
+    "https://www.pudurobotics.com/es/events",
+    "https://www.pudurobotics.com/es/download",
+    "https://www.pudurobotics.com/es/support/fault-reporting",
+    "https://www.pudurobotics.com/es/support/vulnerability-report",
+    "https://www.pudurobotics.com/es/contact-us",
+    "https://www.pudurobotics.com/es/sitemap",
+    "https://www.pudurobotics.com/kr/news",
+    "https://www.pudurobotics.com/kr/events",
+    "https://www.pudurobotics.com/kr/download",
+    "https://www.pudurobotics.com/kr/support/fault-reporting",
+    "https://www.pudurobotics.com/kr/support/vulnerability-report",
+    "https://www.pudurobotics.com/kr/contact-us",
+    "https://www.pudurobotics.com/kr/sitemap",
+    "https://www.pudurobotics.com/fr/news",
+    "https://www.pudurobotics.com/fr/events",
+    "https://www.pudurobotics.com/fr/download",
+    "https://www.pudurobotics.com/fr/support/fault-reporting",
+    "https://www.pudurobotics.com/fr/support/vulnerability-report",
+    "https://www.pudurobotics.com/fr/contact-us",
+    "https://www.pudurobotics.com/fr/sitemap",
+    "https://www.pudurobotics.com/it/news",
+    "https://www.pudurobotics.com/it/events",
+    "https://www.pudurobotics.com/it/download",
+    "https://www.pudurobotics.com/it/support/fault-reporting",
+    "https://www.pudurobotics.com/it/support/vulnerability-report",
+    "https://www.pudurobotics.com/it/contact-us",
+    "https://www.pudurobotics.com/it/sitemap",
+    "https://www.pudurobotics.com/en/accessory",
+    "https://www.pudurobotics.com/zh-HK/accessory",
+    "https://www.pudurobotics.com/jp/accessory",
+    "https://www.pudurobotics.com/de/accessory",
+    "https://www.pudurobotics.com/es/accessory",
+    "https://www.pudurobotics.com/kr/accessory",
+    "https://www.pudurobotics.com/fr/accessory",
+    "https://www.pudurobotics.com/it/accessory",
+    "https://www.pudurobotics.com/en/privacy",
+    "https://www.pudurobotics.com/zh-HK/privacy",
+    "https://www.pudurobotics.com/jp/privacy",
+    "https://www.pudurobotics.com/de/privacy",
+    "https://www.pudurobotics.com/es/privacy",
+    "https://www.pudurobotics.com/kr/privacy",
+    "https://www.pudurobotics.com/fr/privacy"
+  ],
+  "skipped_pages": [
+    "https://www.pudurobotics.com"
+  ]
+}

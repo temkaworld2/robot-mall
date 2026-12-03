@@ -1,0 +1,1 @@
+import { atom } from 'jotai';import type { IPayment,IInvoice } from '@/types/commerce';export const selectedPaymentAtom=atom<IPayment|null>(null);export const paymentsAtom=atom<IPayment[]>([]);export const invoiceAtom=atom<IInvoice|null>(null);export const paymentLoadingAtom=atom(false);

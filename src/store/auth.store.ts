@@ -1,0 +1,1 @@
+import { atom } from 'jotai';import type { IUser } from '@/types/commerce';export const currentUserAtom=atom<IUser|null>(null);export const isAuthenticatedAtom=atom(get=>!!get(currentUserAtom));export const triggerRefetchUserAtom=atom(false);
